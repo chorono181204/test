@@ -1,0 +1,1105 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2022-09-12 05:21+0300\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ja_JP\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\";\n"
+"X-Generator: Poedit 3.1\n"
+
+#: src/sd/Controls.tsx:678
+msgid "\"Share\" button / filename will include \"{sharedInputs}\" after the prompt."
+msgstr ""
+
+#: src/sd/Controls.tsx:277
+msgid "(Denoising) Strength"
+msgstr "(ノイズ除去) 強度"
+
+#: src/Inpaint.tsx:405
+msgid "(drag & drop, sharing coming soon)"
+msgstr "(ドラッグ & ドロップ、共有が間もなく追加されます)"
+
+#~ msgid "{0, plural, one {# Credit} other {# Credits}}"
+#~ msgstr "{0, plural, one {# クレジット} other {# クレジット}}"
+
+#: src/MyAppBar.tsx:485
+msgid "{0, plural, one {There us one unread news update.} other {There are # unread news updates.}}"
+msgstr ""
+
+#~ msgid "{credits, plural, one {# credit remaining} other {# credits remaining}}"
+#~ msgstr "{credits, plural, one {残り # クレジット} other {残り # クレジット}}j"
+
+#: src/GoButton.tsx:72
+msgid "{credits, plural, one {# Credit} other {# Credits}}"
+msgstr "{credits, plural, one {# クレジット} other {# クレジット}}"
+
+#: pages/checkout.tsx:68
+msgid "{numCredits} credits"
+msgstr ""
+
+#: src/GoButton.tsx:85
+msgid "{userCredits, plural, one {# credit remaining} other {# credits remaining}}"
+msgstr "{userCredits, plural, one {残り # クレジット} other {残り # クレジット}}"
+
+#: pages/about.tsx:135
+msgid "<0>@Comamoca_</0> (こまもか🦊) who contributed the name \"KIRI\" (\"霧\") and has just generally been super helpful and supportive of the project 🙏."
+msgstr ""
+
+#: pages/credits.tsx:187
+msgid "<0>*</0>May change at any time."
+msgstr ""
+
+#: pages/credits.tsx:222
+msgid "<0>2nd Class</0>: using free credits but have a balance of at least {MIN_PAID_CREDITS} paid credits."
+msgstr ""
+
+#: pages/about.tsx:123
+msgid "<0>HuggingFace</0> - for their passion and inspiration for making machine learning more accessibe to developers, and in particular, their <1>Diffusers</1> Library."
+msgstr ""
+
+#: pages/about.tsx:32
+msgid "<0>KIRI.ART</0> (\"SD-MUI\") is a WEB UI frontend for <1>Stability.AI</1>'s <2>Stable Diffusion</2>."
+msgstr ""
+
+#: pages/about.tsx:69
+msgid "<0>KIRI</0> (\"霧\") is the Japanese word for \"fog\", a natural phenomena sharing the same \"spreading\" (<1>diffusion</1>) quality as the method we use for image generation. It has a sharp sound, just like the sharp images we hope you'll produce here :) You could thus consider the site to also be called \"fog art\" or \"diffusion art\"."
+msgstr ""
+
+#: src/sd/Controls.tsx:121
+#: src/sd/Controls.tsx:222
+#: src/sd/Controls.tsx:316
+#: src/sd/Controls.tsx:405
+msgid "<0>Learn more</0>"
+msgstr "<0>詳細を見る</0>"
+
+#: pages/about.tsx:114
+msgid "<0>Stability.Ai</0> - for their incredible time, work and efforts in creating <1>StableDiffusion</1> and no less so, their decision to release it publicly with an open source license."
+msgstr "<0>Stability.Ai</0> - <1>StableDiffusion</1> の開発に費やされた膨大な時間と作業、努力、そしてオープンソースライセンスでの一般リリースの決断に。"
+
+#: pages/index.tsx:284
+msgid "<0>Star images from your <1>history</1></0> <2>and have them appear here too!</2>"
+msgstr ""
+
+#: pages/start.tsx:197
+msgid "1) Use at your own risk, we assume no responsibilty for any consequences as a result of your use (or misuse) of this project. 2) Any use of this site or project implies acceptance of its terms, and rules, including the \"be responsible\" rules above, Stable Diffusion's <0>CreativeML Open RAIL-M license</0>, and this project's <1>MIT license</1>."
+msgstr "1) 自己責任でご使用ください。このプロジェクトの使用（または誤用）の結果として生じる結果について、当社は一切の責任を負いません。2) このサイトまたはプロジェクトを使用することは、上記の「自己責任」の原則、Stable Diffusion の <0>CreativeML Open RAIL-M ライセンス</0>、およびこのプロジェクトの <1>MIT ライセンス</1>を含む、その条項および規則に同意することを意味します。"
+
+#: src/sd/Controls.tsx:777
+msgid "A black image will be shown instead."
+msgstr ""
+
+#: src/workboxStuff.tsx:74
+msgid "A newer version of this web app is available, reload to update?"
+msgstr "このウェブアプリの新しいバージョンが利用可能です。再読み込みしてアップデートしますか？"
+
+#: pages/about.tsx:16
+#: src/MyAppBar.tsx:255
+msgid "About"
+msgstr "概要"
+
+#: pages/admin.tsx:221
+msgid "Access Denied."
+msgstr "アクセスが拒否されました。"
+
+#: pages/about.tsx:100
+msgid "Acknowledements and Thanks"
+msgstr "謝辞"
+
+#: src/sd/Addons.tsx:276
+#~ msgid "Add"
+#~ msgstr ""
+
+#: src/Inpaint.tsx:411
+msgid "Adjust prompt and GO"
+msgstr "プロンプトを調整して移動"
+
+#: pages/admin.tsx:227
+#: src/MyAppBar.tsx:266
+msgid "Admin"
+msgstr "管理者"
+
+#: src/OutputImage.tsx:440
+msgid "Alternatively, if this is what you really wanted, turn off the NSFW filter below (you might need to confirm your birthdate first)."
+msgstr ""
+
+#: pages/order/[_id].tsx:58
+msgid "Amount"
+msgstr "総額"
+
+#: src/Starred.tsx:70
+msgid "An error occured:"
+msgstr ""
+
+#: src/sd/Controls.tsx:828
+#~ msgid "Anime.  Original, previous model (v1.2)"
+#~ msgstr ""
+
+#: pages/[_id].tsx:142
+#: pages/[_id].tsx:187
+#: pages/s/[_id].tsx:286
+msgid "Anonymous User"
+msgstr ""
+
+#: pages/history.tsx:279
+msgid "Are you sure?  This action cannot be undone"
+msgstr ""
+
+#: pages/history.tsx:139
+msgid "Are you sure?  This cannot be undone."
+msgstr ""
+
+#: pages/stats.tsx:107
+msgid "As a fully open source project, we're excited to have total transparancy and share this data with you. Get involved now on our <0>GitHub!</0>"
+msgstr ""
+
+#: pages/order/[_id].tsx:75
+msgid "Back to Credits"
+msgstr "クレジットに戻る"
+
+#: pages/start.tsx:126
+msgid "Be Responsible"
+msgstr "責任を持ちましょう"
+
+#: pages/upsample.tsx:91
+msgid "Best for Anime"
+msgstr ""
+
+#: src/sd/Controls.tsx:674
+#~ msgid "Best for Anime characters"
+#~ msgstr "アニメキャラクターに最適"
+
+#: src/sd/Controls.tsx:808
+#~ msgid "Best for Anime.  Final Release.  Oct 6"
+#~ msgstr ""
+
+#: pages/credits.tsx:199
+#~ msgid "Buy 50 credits for $1"
+#~ msgstr "$1 で 50 クレジットを購入"
+
+#: pages/[_id].tsx:126
+#: src/asyncConfirm.tsx:67
+msgid "Cancel"
+msgstr ""
+
+#: pages/s/[_id].tsx:327
+msgid "CFG"
+msgstr ""
+
+#: pages/[_id].tsx:87
+msgid "Check out {username}'s page on kiri.art"
+msgstr ""
+
+#: pages/[_id].tsx:83
+#~ msgid "Check out my awesome work at {url}"
+#~ msgstr ""
+
+#: pages/[_id].tsx:88
+msgid "Check out this user page on kiri.art"
+msgstr ""
+
+#: pages/checkout.tsx:61
+#: pages/checkout.tsx:64
+#: pages/credits.tsx:275
+msgid "Checkout"
+msgstr "お支払い"
+
+#: pages/share_target.tsx:20
+msgid "Choose Share Target"
+msgstr ""
+
+#: src/sd/Controls.tsx:305
+msgid "Classifier-Free Guidance (Scale)"
+msgstr "分類子なしのガイダンス (スケール)"
+
+#: pages/history.tsx:296
+msgid "Clear History"
+msgstr ""
+
+#: pages/credits.tsx:64
+msgid "Code already redeeemed maximum number of times, sorry."
+msgstr "申し訳ありませんが、コードの使用回数がすでに最大数に達しています。"
+
+#: src/Inpaint.tsx:418
+msgid "Coming Soon"
+msgstr "近日追加予定"
+
+#: pages/index.tsx:281
+msgid "Community"
+msgstr ""
+
+#: src/sd/Controls.tsx:795
+msgid "Confirm Date of Birth"
+msgstr ""
+
+#: pages/login.tsx:93
+msgid "Connect with {0}"
+msgstr "{0} とつなげる"
+
+#: pages/[_id].tsx:104
+msgid "Copied to clipboard"
+msgstr ""
+
+#: src/sd/Addons/common.tsx:373
+msgid "Created images may not be sold."
+msgstr ""
+
+#: pages/order/[_id].tsx:64
+msgid "Credits"
+msgstr ""
+
+#: src/MyAppBar.tsx:412
+msgid "Credits:"
+msgstr "クレジット: "
+
+#: pages/order/[_id].tsx:61
+msgid "Currency"
+msgstr "通貨"
+
+#: pages/order/[_id].tsx:55
+msgid "Date"
+msgstr "日付"
+
+#: pages/account/data.tsx:81
+msgid "Delete My Account"
+msgstr ""
+
+#: src/Starred.tsx:25
+msgid "Delete this star?"
+msgstr ""
+
+#: src/sd/Controls.tsx:115
+msgid "Description / caption of your desired image. May include art styles like 'impressionist', 'digital art', photographic styles and lenses, and other hints."
+msgstr "ご希望の画像の説明/キャプション。 「印象派」、「デジタルアート」、写真のスタイルやレンズなどのアートスタイル、その他のヒントが含まれる場合があります。"
+
+#: src/sd/Controls.tsx:214
+msgid "Description of all the things you <0>don't want</0> in the output image, e.g. prompt: \"bouquet of roses\", negative prompt: \"red roses\". You can also ask to exclude common diffusion artifacts like \"deformed hands\". Click the \"reset\" icon for some common defaults."
+msgstr ""
+
+#: pages/account/data.tsx:132
+msgid "Destroy my Data"
+msgstr ""
+
+#: pages/account/data.tsx:134
+msgid "Destroying..."
+msgstr ""
+
+#: pages/start.tsx:130
+msgid "Do not create any harmful content (racist, inciteful, etc)."
+msgstr "有害なコンテンツ (人種差別、扇動的など) を作成しないでください。"
+
+#: pages/account/data.tsx:136
+msgid "Done!"
+msgstr ""
+
+#: pages/credits.tsx:198
+msgid "Earn free credits by contributing to the project on GitHub!"
+msgstr "GitHub でプロジェクトに貢献して、無料クレジットを獲得しましょう！"
+
+#: pages/logs.tsx:508
+msgid "Event Log"
+msgstr ""
+
+#: pages/index.tsx:320
+msgid "Explicit"
+msgstr ""
+
+#: pages/upsample.tsx:141
+msgid "Face Enhance"
+msgstr ""
+
+#: pages/upsample.tsx:149
+msgid "Face Restoration. Good for photorealistic images, bad for anime."
+msgstr ""
+
+#: pages/s/[_id].tsx:233
+#: src/sd/Addons/common.tsx:421
+msgid "Failed to copy to clipboard"
+msgstr ""
+
+#: src/MyAppBar.tsx:209
+msgid "FAQ"
+msgstr ""
+
+#: pages/upsample.tsx:261
+msgid "File is not a valid image."
+msgstr ""
+
+#: pages/upsample.tsx:267
+msgid "File is too large; {maxSizeText} max."
+msgstr ""
+
+#: pages/index.tsx:70
+msgid "Filter"
+msgstr ""
+
+#: src/sd/Controls.tsx:773
+msgid "Filter out images that may be NSFW (\"Not Safe for Work\") and inappropriate for under 18s."
+msgstr ""
+
+#: src/sd/Controls.tsx:798
+#~ msgid "Fine-tuned SD; Best for Inpainting"
+#~ msgstr ""
+
+#: src/MyAppBar.tsx:222
+msgid "Forums"
+msgstr ""
+
+#: pages/credits.tsx:178
+msgid "Free Credits"
+msgstr "無料クレジット"
+
+#: pages/faq.tsx:81
+msgid "Frequently Asked Questions (FAQ)"
+msgstr ""
+
+#: src/sd/Controls.tsx:798
+#~ msgid "Full precision, slower, sometimes better."
+#~ msgstr ""
+
+#: pages/upsample.tsx:101
+msgid "General - v3"
+msgstr ""
+
+#: src/GoButton.tsx:71
+msgid "Get More Credits"
+msgstr "クレジットをさらに取得"
+
+#: pages/login.tsx:56
+#: src/MyAppBar.tsx:245
+msgid "GitHub"
+msgstr "GitHub"
+
+#: src/GoButton.tsx:69
+msgid "Go"
+msgstr "進む"
+
+#: pages/login.tsx:40
+msgid "Google"
+msgstr "Google"
+
+#: pages/s/[_id].tsx:343
+#: src/sd/Controls.tsx:483
+msgid "Height"
+msgstr "高さ"
+
+#: pages/history.tsx:287
+#: src/MyAppBar.tsx:409
+msgid "History"
+msgstr ""
+
+#: pages/history.tsx:151
+#~ msgid "History is kept on your <0>local device only</0>. It is not backed up to the cloud nor visible to others (in contrast to \"starred\" images). Only the last {MAX_HISTORY} items are kept."
+#~ msgstr ""
+
+#: pages/history.tsx:240
+#~ msgid "History is kept on your <0>local device only</0>. It is not backed up to the cloud nor visible to others (in contrast to <1>starred</1> images). Only the last {MAX_HISTORY} items are kept."
+#~ msgstr ""
+
+#: pages/history.tsx:289
+msgid "History is kept on your <0>local device only</0>. It is not backed up to the cloud nor visible to others (in contrast to your <1>starred</1> images). Only the last {MAX_HISTORY} items are kept."
+msgstr ""
+
+#: pages/index.tsx:271
+#: pages/start.tsx:108
+#: src/MyAppBar.tsx:122
+msgid "Home"
+msgstr "ホーム"
+
+#: src/sd/Controls.tsx:311
+msgid "How closely to follow the prompt. Lower values = more creative, more variety. Higher values = more exact, may cause artifacts. Values of 5 - 15 tend to work best."
+msgstr "プロンプトに従う程度。 値が低い = より創造的で、より多様性があります。 値が高い = より正確で、アーティファクトが発生する場合があります。 5 ～ 15 の値が最適です。"
+
+#: src/sd/Controls.tsx:351
+msgid "Image Guidance Scale"
+msgstr ""
+
+#: pages/upsample.tsx:211
+#: src/InputImage.tsx:28
+msgid "Image Loaded"
+msgstr ""
+
+#: pages/img2img.tsx:17
+#: pages/start.tsx:27
+#: src/MyAppBar.tsx:152
+msgid "Image to Image"
+msgstr "画像から画像へ"
+
+#: src/Inpaint.tsx:423
+msgid "Image will be down scaled to max 1024x1024."
+msgstr ""
+
+#: src/Inpaint.tsx:528
+#~ msgid "Image will be scaled to max 512x512 (for now)"
+#~ msgstr "画像は最大 512x512 にスケール調整されます (現時点では)"
+
+#: pages/upsample.tsx:378
+msgid "Images should be max {maxSizeText}."
+msgstr ""
+
+#: src/IPix2Pix.tsx:49
+msgid "Important Tips"
+msgstr ""
+
+#: src/OutputImage.tsx:384
+msgid "Inpaint"
+msgstr ""
+
+#: pages/inpaint.tsx:17
+#: pages/start.tsx:33
+#: src/MyAppBar.tsx:167
+#: src/OutputImage.tsx:462
+msgid "Inpainting"
+msgstr "インペインティング"
+
+#: pages/ipix2pix.tsx:17
+#: src/MyAppBar.tsx:197
+#: src/OutputImage.tsx:377
+msgid "Instruct Pix2Pix"
+msgstr ""
+
+#: src/IPix2Pix.tsx:51
+msgid "Instruct-Pix2Pix is a Stable Diffusion model fine-tuned for editing images from human instructions. Given an input image and a written instruction that tells the model what to do, the model follows these instructions to edit the image."
+msgstr ""
+
+#: pages/about.tsx:52
+msgid "It can be used here instantly with free & paid credits, run for free on your own computer (if you have a suitable GPU) or very cheaply via <0>banana.dev</0>'s serverless GPU cloud (see the <1>README</1> for details). Get involved in our <2>GitHub project page</2> and let's build something awesome together."
+msgstr ""
+
+#: pages/about.tsx:45
+msgid "It is Free and Open Source Software (\"FOSS\") developed by the community."
+msgstr ""
+
+#: pages/about.tsx:40
+msgid "It's focus is a simple, <0>zero-setup</0>, <1>mobile-first</1> interface that's <2>easy-to-share</2> with friends."
+msgstr ""
+
+#: src/Starred.tsx:74
+msgid "Item was reported {0} times has been removed.  Thank you!"
+msgstr ""
+
+#: src/Starred.tsx:78
+msgid "Item was reported {0} times.  Thanks for reporting!"
+msgstr ""
+
+#: src/Starred.tsx:37
+msgid "Items reported by {NUM_REPORTS_UNTIL_REMOVAL} users will be automatically removed."
+msgstr ""
+
+#: src/sd/Controls.tsx:850
+#~ msgid "Japanese / Japanglish prompt input, style"
+#~ msgstr "日本語 / 日本語英語のプロンプト入力、スタイル"
+
+#: pages/stats.tsx:262
+#: pages/stats.tsx:386
+#: pages/stats.tsx:527
+msgid "Last 2 weeks"
+msgstr ""
+
+#: pages/stats.tsx:123
+msgid "Last 24 hours"
+msgstr ""
+
+#: pages/stats.tsx:78
+#~ msgid "Last 30 days"
+#~ msgstr ""
+
+#: src/sd/Controls.tsx:768
+#~ msgid "Latest Stable Diffusion, Nov 24th! (512x512)"
+#~ msgstr ""
+
+#: src/sd/Controls.tsx:778
+#~ msgid "Latest Stable Diffusion, Nov 24th! (768x768)"
+#~ msgstr ""
+
+#: src/sd/Controls.tsx:768
+#~ msgid "Latest Stable Diffusion, Oct 20th!"
+#~ msgstr ""
+
+#: pages/[_id].tsx:199
+#: pages/credits.tsx:109
+msgid "Loading..."
+msgstr "読み込み中..."
+
+#: src/GoButton.tsx:70
+#: src/MyAppBar.tsx:438
+msgid "Login"
+msgstr "ログイン"
+
+#: src/MyAppBar.tsx:426
+msgid "Logout"
+msgstr "ログアウト"
+
+#: src/sd/Controls.tsx:494
+#~ msgid "Maximum size is 1024x768 or 768x1024 because of memory limits."
+#~ msgstr "メモリの制限により、最大解像度は 1024x768 または 768x1024 です。"
+
+#: src/sd/Addons/common.tsx:363
+msgid "May only be used with free credits."
+msgstr ""
+
+#: pages/s/[_id].tsx:293
+#: pages/upsample.tsx:63
+#: pages/upsample.tsx:67
+#: src/sd/ModelSelect.tsx:427
+#: src/sd/ModelSelect.tsx:440
+msgid "Model"
+msgstr "モデル"
+
+#: src/sd/Addons/common.tsx:264
+msgid "Model is already added."
+msgstr ""
+
+#: src/sd/Addons/common.tsx:240
+msgid "Model must be a \"{0}\", not a \"{type}\"."
+msgstr ""
+
+#: src/sd/Addons/common.tsx:207
+#~ msgid "Model must be a \"{requiredType}\", not a \"{type}\"."
+#~ msgstr ""
+
+#: src/sd/Addons.tsx:145
+#~ msgid "Model must be a \"Textual Inversion\", not a \"{type}\"."
+#~ msgstr ""
+
+#: pages/index.tsx:342
+msgid "Most Popular"
+msgstr ""
+
+#: pages/index.tsx:339
+msgid "Most Recent"
+msgstr ""
+
+#: src/sd/Controls.tsx:456
+#~ msgid "Must be a multiple of 64. Maximum image size is 1024x768 or 768x1024 because of memory limits."
+#~ msgstr "64 の倍数である必要があります。 メモリの制限により、最大解像度は 1024x768 または 768x1024 です。"
+
+#: src/sd/Controls.tsx:456
+#: src/sd/Controls.tsx:495
+msgid "Must be a multiple of 64. Maximum size is 1024x1024 because of memory limits (but you can upsample to 4x resolution afterwards)."
+msgstr ""
+
+#: src/sd/Addons/common.tsx:355
+msgid "Must credit the model creator."
+msgstr ""
+
+#: pages/credits.tsx:166
+msgid "My Credits"
+msgstr "私のクレジット"
+
+#: pages/account/data.tsx:26
+#: src/MyAppBar.tsx:415
+msgid "My Data"
+msgstr ""
+
+#: pages/s/[_id].tsx:324
+#: src/sd/Controls.tsx:191
+msgid "Negative Prompt"
+msgstr ""
+
+#: pages/stats.tsx:134
+#~ msgid "New Requests"
+#~ msgstr ""
+
+#: pages/stats.tsx:596
+msgid "New Users"
+msgstr ""
+
+#: pages/news.tsx:12
+msgid "News"
+msgstr "ニュース"
+
+#: pages/credits.tsx:192
+msgid "Next credits on:"
+msgstr "次のクレジット："
+
+#: pages/start.tsx:135
+msgid "No deepfakes aside for fair use (e.g. humour, education, nothing misleading or political)."
+msgstr "フェアユース以外のディープフェイクはありません（例：ユーモア、教育、誤解を招くもの、政治的なもの）。"
+
+#: pages/credits.tsx:61
+msgid "No such code exists."
+msgstr "そのようなコードは存在しません。"
+
+#: src/sd/Addons/common.tsx:203
+msgid "No valid model ID, URL, or hash found."
+msgstr ""
+
+#: pages/account/data.tsx:143
+msgid "Note: this only deletes your data from our servers and <0>this device</0>. If you have used our app on other devices, you should uninstall it there too (or clear the browser's local storage)."
+msgstr ""
+
+#: src/Inpaint.tsx:417
+msgid "Notes"
+msgstr "メモ"
+
+#: pages/index.tsx:306
+#: src/sd/Controls.tsx:765
+msgid "NSFW Filter"
+msgstr ""
+
+#: src/sd/Controls.tsx:400
+msgid "Number of denoising steps (how many times to iterate over and improve the image). Larger numbers take longer to render but may produce higher quality results."
+msgstr "ノイズ除去のステップ数 (画像をやり直して改善する回数)。 数値が大きいほどレンダリングに時間がかかりますが、より質が高い結果が得られる場合があります。"
+
+#: src/sd/Controls.tsx:391
+msgid "Number of Inference Steps"
+msgstr "推論ステップ数"
+
+#: src/asyncConfirm.tsx:70
+msgid "OK"
+msgstr ""
+
+#: pages/index.tsx:90
+msgid "Only show stars with matching prompts. More advanced filters coming soon. Separate multiple terms with a pipe (\"|\") character."
+msgstr ""
+
+#: pages/start.tsx:166
+msgid "Open Source, developer friendly."
+msgstr ""
+
+#: pages/order/[_id].tsx:52
+msgid "Order {_id}"
+msgstr "注文 {_id}"
+
+#: pages/credits.tsx:293
+#: pages/order/[_id].tsx:78
+msgid "Order History"
+msgstr "注文履歴"
+
+#: pages/order/[_id].tsx:49
+#: pages/orders.tsx:46
+msgid "Order Status"
+msgstr "注文状況"
+
+#: pages/orders.tsx:49
+msgid "Orders"
+msgstr "注文"
+
+#: pages/upsample.tsx:81
+msgid "Original model, best for most cases."
+msgstr "元のモデル、ほとんどのケースに最適"
+
+#: pages/stats.tsx:616
+msgid "Our <0>event logs</0> are also available."
+msgstr ""
+
+#: pages/credits.tsx:210
+msgid "Paid credits help you jump the queue!"
+msgstr ""
+
+#: src/CheckoutForm.tsx:82
+msgid "Pay"
+msgstr "支払う"
+
+#: src/sd/Controls.tsx:536
+msgid "Please enter a valid seed or turn \"Randomize\" back on."
+msgstr "有効なシードを入力するか、「ランダム化」をもう一度有効にしてください。"
+
+#: pages/credits.tsx:273
+#: src/CheckoutForm.tsx:82
+msgid "Please wait..."
+msgstr "お待ちください..."
+
+#: src/OutputImage.tsx:438
+msgid "Potential NSFW content detected. A black image was returned instead. Try again with a different prompt and/or seed."
+msgstr ""
+
+#: pages/account/data.tsx:29
+msgid "Privacy"
+msgstr ""
+
+#: pages/privacy.tsx:14
+#: src/Copyright.tsx:28
+msgid "Privacy Policy"
+msgstr "プライバシーポリシー"
+
+#: src/MyAppBar.tsx:406
+msgid "Profile"
+msgstr ""
+
+#: pages/start.tsx:150
+msgid "Project Goals"
+msgstr ""
+
+#: pages/s/[_id].tsx:320
+#: src/sd/Controls.tsx:93
+msgid "Prompt"
+msgstr ""
+
+#: src/sd/Controls.tsx:981
+msgid "Provider 1 is our original, historic provider. Provider 2 is a new, additional provider - with generations costing 0.25 credits each - temporarily - while we're still working on this."
+msgstr ""
+
+#: pages/credits.tsx:170
+msgid "Purchase Successful!"
+msgstr "購入しました!"
+
+#: pages/credits.tsx:203
+msgid "Purchased Credits"
+msgstr "購入したクレジット"
+
+#: pages/credits.tsx:206
+msgid "Purchased credits are used after you run out of free credits that month, and don't expire."
+msgstr "購入したクレジットはその月の無料クレジットがなくなると使用され、有効期限はありません。"
+
+#: src/sd/Controls.tsx:357
+msgid "Push the generated image towards the inital image. Higher image guidance scale encourages generated images that are closely linked to the source image, usually at the expense of lower image quality."
+msgstr ""
+
+#: src/Inpaint.tsx:398
+msgid "Quick Start"
+msgstr "クイックスタート"
+
+#: src/sd/Controls.tsx:609
+msgid "Randomize"
+msgstr "ランダム化"
+
+#: src/sd/Controls.tsx:617
+msgid "Randomize Seed on every request. This means each new image will be completely different. If you want to, instead, \"tweak\" your last creation, turn this off."
+msgstr "すべての要求でシードをランダム化します。 つまり、新しい画像はそれぞれ完全に異なるものになります。 代わりに前回の作品を「調整」したい場合は、この機能をオフにしてください。"
+
+#: pages/start.tsx:212
+msgid "Read the full Terms of Service below."
+msgstr "下の完全なサービス規約をお読みください。"
+
+#: pages/order/[_id].tsx:71
+msgid "Reason"
+msgstr "理由"
+
+#: pages/credits.tsx:109
+msgid "Redeem"
+msgstr "利用する"
+
+#: pages/credits.tsx:100
+msgid "Redeem Credit Code"
+msgstr "クレジットコードを利用する"
+
+#: pages/credits.tsx:296
+msgid "Reminder: this is Free and Open Source Software. You can run your own copy for free on your own PC, with either a suitable graphics card or a cheap Banana.Dev acccount. More info on the <0>About Page</0>."
+msgstr "ご注意: これは無料オープンソースソフトウェアです。 適切なグラフィックカードまたは安価な Banana.Dev アカウントを使用して、ご自身の PC でご自身のコピーを無料で実行できます。 詳しくは<0>ページについて</0>をご覧ください。"
+
+#: pages/about.tsx:57
+#~ msgid "Rendering can be performed either 1) locally with a Banana.Dev docker image (recommended), 2) locally with an existing Stable Diffusion installation, or 3) remotely via a Banana.Dev account. Details in the <0>project README</0>."
+#~ msgstr "レンダリングは、1) Banana.Dev Docker の画像を使用してローカルで (推奨) 実行、2) すでにインストールされた Stable Diffusion を使用してローカルで実行、または 3) Banana.Dev アカウントを介してリモートで実行できます。 詳細は<0>プロジェクトの README</0> でご確認ください。"
+
+#: src/Starred.tsx:36
+msgid "Report this star?"
+msgstr ""
+
+#: pages/stats.tsx:123
+#: pages/stats.tsx:262
+#: pages/stats.tsx:386
+msgid "Requests"
+msgstr ""
+
+#: pages/resources.tsx:11
+msgid "Resources"
+msgstr "リソース"
+
+#: src/Inpaint.tsx:417
+msgid "Roadmap"
+msgstr "ロードマップ"
+
+#: src/sd/Controls.tsx:875
+#: src/sd/Controls.tsx:879
+msgid "Sampler"
+msgstr ""
+
+#: pages/[_id].tsx:131
+msgid "Save"
+msgstr ""
+
+#: src/sd/Addons/common.tsx:100
+msgid "Scale"
+msgstr ""
+
+#: pages/about.tsx:32
+#~ msgid "SD-MUI is a WEB UI frontend for <0>Stability.AI</0>'s <1>Stable Diffusion</1>. It is FOSS (Free and Open Source Software Frontend) and developed by the community."
+#~ msgstr "SD-MUI は、<0>Stability.AI</0> の <1>Stable Diffusion</1> web UI のフロントエンドです。 これは FOSS (無料オープンソースソフトウェアフロントエンド) であり、コミュニティによって開発されています。"
+
+#: pages/checkout.tsx:80
+msgid "Secure Payment via Stripe.com and partners."
+msgstr ""
+
+#: pages/s/[_id].tsx:146
+msgid "See all inputs and remix at {url}"
+msgstr ""
+
+#: pages/account/data.tsx:60
+msgid "See also our <0>Terms of Service</0> and <1>Privacy Policy</1>"
+msgstr ""
+
+#: pages/s/[_id].tsx:149
+#: src/OutputImage.tsx:167
+msgid "See my Kiri.Art creation!"
+msgstr ""
+
+#: pages/s/[_id].tsx:347
+#: src/sd/Controls.tsx:526
+msgid "Seed"
+msgstr "シード"
+
+#: src/OutputImage.tsx:455
+msgid "SEND IMAGE TO"
+msgstr ""
+
+#: src/sd/Controls.tsx:670
+msgid "Share Inputs"
+msgstr ""
+
+#: pages/starred.tsx:28
+#~ msgid "Share your Stars with the World"
+#~ msgstr ""
+
+#: pages/s/[_id].tsx:331
+msgid "Sheduler"
+msgstr ""
+
+#: pages/credits.tsx:235
+msgid "So, just owning {MIN_PAID_CREDITS} paid credits"
+msgstr ""
+
+#: src/sd/Controls.tsx:977
+msgid "Speed, stability, cost"
+msgstr ""
+
+#: src/sd/Controls.tsx:788
+#~ msgid "Stable Diffusion from Oct 20th"
+#~ msgstr ""
+
+#: pages/starred.tsx:24
+#: src/MyAppBar.tsx:389
+#~ msgid "Starred"
+#~ msgstr ""
+
+#: pages/index.tsx:275
+msgid "Start Creating"
+msgstr ""
+
+#: pages/stats.tsx:104
+#: src/MyAppBar.tsx:232
+msgid "Stats"
+msgstr ""
+
+#: pages/order/[_id].tsx:67
+msgid "Status"
+msgstr "ステータス"
+
+#~ msgid "Status: In Active Development"
+#~ msgstr "ステータス：開発中"
+
+#: pages/s/[_id].tsx:335
+msgid "Steps"
+msgstr ""
+
+#: pages/credits.tsx:91
+msgid "Successfully redeemed {0} credits."
+msgstr "{0}クレジットを利用しました。"
+
+#: pages/start.tsx:155
+msgid "Super simple, easy to share."
+msgstr ""
+
+#: pages/credits.tsx:214
+msgid "Tell me more?"
+msgstr ""
+
+#: pages/start.tsx:194
+#: src/Copyright.tsx:24
+msgid "Terms of Service"
+msgstr "利用規約"
+
+#: pages/start.tsx:21
+#: pages/txt2img.tsx:126
+#: src/MyAppBar.tsx:137
+msgid "Text to Image"
+msgstr "テキストから画像へ"
+
+#: pages/credits.tsx:281
+#: src/CheckoutForm.tsx:86
+msgid "The charge will appear from \"Wastelands Networking\" or \"KIRI.ART\"."
+msgstr ""
+
+#: pages/credits.tsx:NaN
+#~ msgid "The charge will appear from \"Wastelands Networking\" or \"Wastelands* SD-MUI\"."
+#~ msgstr "「Wastelands Networking」または「Wastelands* SD-MUI」から請求されます。"
+
+#: pages/credits.tsx:216
+msgid "There are 3 queue priorites, served in this order:"
+msgstr ""
+
+#: src/Starred.tsx:26
+msgid "This cannot be undone.  All likes will be lost."
+msgstr ""
+
+#: pages/start.tsx:185
+msgid "This project is based on Free and Open Source Software. You can run it on your own computer for free (if you have a suitable GPU, or with your own Banana serverless GPU account). Want to get involved? See the <0>about</0> page."
+msgstr "このプロジェクトは、無料オープンソースソフトウェアに基づいています。 ご自身のコンピューターで無料で実行できます (適切な GPU がある場合、またはご自身の Banana サーバーレス GPU アカウントを使用している場合)。 参加したいですか? <0>概要</0>ページをご覧ください。"
+
+#: pages/credits.tsx:287
+msgid "This project is community run by volunteers in our spare time. We make no guarantees, and refunds are not possible at this time."
+msgstr ""
+
+#: pages/credits.tsx:210
+#~ msgid "This project is community run by volunteers in our spare time. We make no guarantees. It could stop working at any time, and no refunds will be provided. To that end, it is only possible to buy $1 worth of credits at a time."
+#~ msgstr "このプロジェクトは、ボランティアが空き時間に運営するコミュニティです。 保証は一切ありません。 いつでも機能しなくなる可能性があり、返金はいたしません。 そのため、一度に購入できるのは 1 ドル相当のクレジットのみです。"
+
+#: pages/credits.tsx:229
+msgid "those using free credits, and have {MIN_PAID_CREDITS} or less paid credits."
+msgstr ""
+
+#: pages/credits.tsx:219
+msgid "those using paid credits."
+msgstr ""
+
+#: pages/checkout.tsx:73
+msgid "TOTAL"
+msgstr ""
+
+#: pages/credits.tsx:174
+msgid "Total Credits"
+msgstr "合計クレジット"
+
+#: pages/credits.tsx:176
+msgid "Total credits available for immediate use."
+msgstr "すぐに使用できる合計クレジット。"
+
+#: pages/stats.tsx:370
+#: pages/stats.tsx:512
+msgid "Total Requests"
+msgstr ""
+
+#: pages/stats.tsx:602
+msgid "Total Users"
+msgstr ""
+
+#: pages/start.tsx:168
+msgid "Transparent development and easy for developers to get involved. Especially web devs without any prior background in Machine Learning."
+msgstr ""
+
+#: pages/login.tsx:48
+msgid "Twitter"
+msgstr ""
+
+#: pages/account/data.tsx:94
+msgid "Type the text in the box below to enable this service."
+msgstr ""
+
+#: src/Inpaint.tsx:403
+msgid "Upload an image with button below"
+msgstr "下のボタンで画像をアップロードします"
+
+#: src/OutputImage.tsx:387
+#: src/OutputImage.tsx:459
+msgid "Upsample"
+msgstr ""
+
+#: pages/start.tsx:39
+#: pages/upsample.tsx:340
+#: src/MyAppBar.tsx:182
+msgid "Upsampling"
+msgstr ""
+
+#: pages/checkout.tsx:73
+msgid "USD"
+msgstr ""
+
+#: src/Inpaint.tsx:408
+msgid "Use mouse / finger to draw mask over it"
+msgstr "マウスまたは指を使って、重ねてマスクを描きます"
+
+#: pages/account/data.tsx:90
+msgid "Use the button below to <0>irreversably</0> delete your account and all associated data."
+msgstr ""
+
+#: pages/[_id].tsx:188
+#: pages/[_id].tsx:200
+msgid "User not found"
+msgstr ""
+
+#: pages/[_id].tsx:136
+msgid "Username not available."
+msgstr ""
+
+#: pages/stats.tsx:527
+msgid "Users"
+msgstr ""
+
+#: src/sd/Controls.tsx:547
+msgid "Using an identical seed with identical options (prompt, guidance scale, etc) will always produce the same image. This can be useful to tweak prior creations, to understand how the other options affect the process (by removing the \"random\" element), or when sharing your work. A number between {0} and {MAX_SEED_VALUE}."
+msgstr "同じシードとオプション (プロンプト、ガイダンススケールなど) を使うと、常に同じ画像が作成されます。 これは、以前の作品を調整したり、(「ランダム」な要素を取り除いて) 他のオプションがプロセスに与える影響を把握したり、作品を共有したりする際に便利です。 {0} から {MAX_SEED_VALUE} の間の数字。"
+
+#: pages/about.tsx:104
+msgid "We cannot overstate our thanks, appreciation and gratitude towards the following researchers, organizations and companies for their role in helping to <0>democratize AI</0>."
+msgstr "<0>誰もが AI を使えるようにする</0>取り組みにご協力いただいた、次の研究者、団体、企業の皆様への感謝の気持ちは、言葉では表しきれません。"
+
+#: pages/account/data.tsx:47
+msgid "We keep a log of <0>user requests</0> that <1>do not include prompts</1> nor input images or result images (except for images you've starred)."
+msgstr ""
+
+#: src/IPix2Pix.tsx:49
+msgid "What is this?"
+msgstr ""
+
+#: pages/s/[_id].tsx:339
+#: src/sd/Controls.tsx:444
+msgid "Width"
+msgstr "幅"
+
+#: src/sd/Controls.tsx:455
+#: src/sd/Controls.tsx:494
+msgid "Width of output image."
+msgstr "出力画像の幅。"
+
+#: pages/account/data.tsx:67
+msgid "You can download your data at anytime, in a ZIP file (of JSON collections). This includes <0>all data</0> in our database associated with your account."
+msgstr ""
+
+#: pages/about.tsx:44
+#~ msgid "You can run it for free on your own computer (if you have a suitable GPU) or very cheaply via <0>Banana.Dev</0>'s serverless GPU cloud. Get involved in our <1>GitHub project</1> and let's build something awesome together."
+#~ msgstr "ご自身のコンピューター (適切な GPU がある場合) で無料で実行するか、<0>Banana.Dev</0> のサーバーレス GPU クラウドからの実行も非常に安価です。 <1>GitHub プロジェクト</1>に参加して、素晴らしいものを一緒に作りましょう。"
+
+#: pages/credits.tsx:67
+msgid "You have already redeemed this code before."
+msgstr "このコードは以前に利用したことがあります。"
+
+#: pages/start.tsx:141
+msgid "You must make clear on any content you share elsewhere that the image is computer generated."
+msgstr "他の場所で共有するコンテンツについては、その画像がコンピューターで生成されたものであることを明確に示す必要があります。"
+
+#: pages/credits.tsx:181
+#~ msgid "Your <0>{0}</0><1>*</1> free credits are topped up every <2>day</2><3>*</3>. They are used before your paid credits. Unused credits don't carry over."
+#~ msgstr ""
+
+#: pages/credits.tsx:180
+msgid "Your <0>{DAILY_FREE_CREDITS}</0><1>*</1> free credits are topped up every <2>day</2><3>*</3>. They are used before your paid credits. Unused credits don't carry over."
+msgstr ""
+
+#: pages/account/data.tsx:43
+msgid "Your <0>history</0> is stored on your local device only, and is not backed up to our servers."
+msgstr ""
+
+#: pages/account/data.tsx:54
+msgid "Your <0>IP address</0> and user agent is recorded on each successful log in."
+msgstr ""
+
+#: pages/starred.tsx:32
+#~ msgid "Your <0>starred</0> items are public and appear on your profile."
+#~ msgstr ""
+
+#: pages/account/data.tsx:38
+msgid "Your data is stored in our database in <0>Paris, France</0>."
+msgstr ""
+
+#~ msgid "Your free credits are topped up every month. They are used before your paid credits. Unused credits don't carry over."
+#~ msgstr "無料クレジットは毎月チャージされます。 これらは、支払ったクレジットの前に使用されます。 未使用のクレジットは持ち越されません。"
+
+#: pages/start.tsx:157
+msgid "Zero setup, mobile-first. Easy for anyone - no matter their tech experience - to have access to this technology, and be able to play around and get excited about it."
+msgstr ""

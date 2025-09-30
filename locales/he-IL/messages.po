@@ -1,0 +1,1118 @@
+msgid ""
+msgstr ""
+"POT-Creation-Date: 2022-09-12 05:21+0300\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: @lingui/cli\n"
+"Language: he-IL\n"
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: \n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Plural-Forms: nplurals=2; plural=n != 1;"\n"
+
+#: src/sd/Controls.tsx:678
+msgid "\"Share\" button / filename will include \"{sharedInputs}\" after the prompt."
+msgstr ""
+
+#: src/sd/Controls.tsx:277
+msgid "(Denoising) Strength"
+msgstr "(הפחתת רעש) עוצמה"
+
+#: src/Inpaint.tsx:405
+msgid "(drag & drop, sharing coming soon)"
+msgstr ""
+
+#: src/sd/Controls.tsx:804
+#~ msgid "{0, plural, one {# Credit} other {# Credits}}"
+#~ msgstr ""
+
+#: src/MyAppBar.tsx:485
+msgid "{0, plural, one {There us one unread news update.} other {There are # unread news updates.}}"
+msgstr ""
+
+#: src/sd/Controls.tsx:480
+#~ msgid "{0} Credit"
+#~ msgstr ""
+
+#: src/sd/Controls.tsx:817
+#~ msgid "{credits, plural, one {# credit remaining} other {# credits remaining}}"
+#~ msgstr ""
+
+#: src/GoButton.tsx:72
+msgid "{credits, plural, one {# Credit} other {# Credits}}"
+msgstr ""
+
+#: src/sd/Controls.tsx:628
+#~ msgid "{credits} credits remaining"
+#~ msgstr ""
+
+#: pages/checkout.tsx:68
+msgid "{numCredits} credits"
+msgstr ""
+
+#: src/GoButton.tsx:85
+msgid "{userCredits, plural, one {# credit remaining} other {# credits remaining}}"
+msgstr ""
+
+#: pages/about.tsx:135
+msgid "<0>@Comamoca_</0> (こまもか🦊) who contributed the name \"KIRI\" (\"霧\") and has just generally been super helpful and supportive of the project 🙏."
+msgstr ""
+
+#: pages/credits.tsx:187
+msgid "<0>*</0>May change at any time."
+msgstr ""
+
+#: pages/credits.tsx:222
+msgid "<0>2nd Class</0>: using free credits but have a balance of at least {MIN_PAID_CREDITS} paid credits."
+msgstr ""
+
+#: pages/about.tsx:123
+msgid "<0>HuggingFace</0> - for their passion and inspiration for making machine learning more accessibe to developers, and in particular, their <1>Diffusers</1> Library."
+msgstr ""
+
+#: pages/about.tsx:32
+msgid "<0>KIRI.ART</0> (\"SD-MUI\") is a WEB UI frontend for <1>Stability.AI</1>'s <2>Stable Diffusion</2>."
+msgstr ""
+
+#: pages/about.tsx:69
+msgid "<0>KIRI</0> (\"霧\") is the Japanese word for \"fog\", a natural phenomena sharing the same \"spreading\" (<1>diffusion</1>) quality as the method we use for image generation. It has a sharp sound, just like the sharp images we hope you'll produce here :) You could thus consider the site to also be called \"fog art\" or \"diffusion art\"."
+msgstr ""
+
+#: src/sd/Controls.tsx:121
+#: src/sd/Controls.tsx:222
+#: src/sd/Controls.tsx:316
+#: src/sd/Controls.tsx:405
+msgid "<0>Learn more</0>"
+msgstr "<0>למידע נוסף</0>"
+
+#: pages/about.tsx:114
+msgid "<0>Stability.Ai</0> - for their incredible time, work and efforts in creating <1>StableDiffusion</1> and no less so, their decision to release it publicly with an open source license."
+msgstr ""
+
+#: pages/index.tsx:284
+msgid "<0>Star images from your <1>history</1></0> <2>and have them appear here too!</2>"
+msgstr ""
+
+#: pages/start.tsx:197
+msgid "1) Use at your own risk, we assume no responsibilty for any consequences as a result of your use (or misuse) of this project. 2) Any use of this site or project implies acceptance of its terms, and rules, including the \"be responsible\" rules above, Stable Diffusion's <0>CreativeML Open RAIL-M license</0>, and this project's <1>MIT license</1>."
+msgstr "1) השימוש הוא על אחריותך בלבד, איננו אחראים להשלכות שימושכם בפרויקט זה (או שימוש בלתי הולם בו). 2) כל שימוש באתר או בפרויקט זה מהווה הסכמה לתנאים ולכללים שלו, כולל כללי \"גילוי אחריות\" כמפורט למעלה, <0>רישיון {LRM}CreativeML Open RAIL-M</0> וגם <1>רישיון {LRM}MIT</1> של פרויקט זה."
+
+#: src/sd/Controls.tsx:777
+msgid "A black image will be shown instead."
+msgstr ""
+
+#: src/workboxStuff.tsx:74
+msgid "A newer version of this web app is available, reload to update?"
+msgstr "קיימת גרסה חדשה של יישום רשת זה. האם לטעון מחדש כדי לעדכן?"
+
+#: pages/about.tsx:16
+#: src/MyAppBar.tsx:255
+msgid "About"
+msgstr "אודות"
+
+#: pages/admin.tsx:221
+msgid "Access Denied."
+msgstr "הגישה נדחתה."
+
+#: pages/about.tsx:100
+msgid "Acknowledements and Thanks"
+msgstr ""
+
+#: src/sd/Addons.tsx:276
+#~ msgid "Add"
+#~ msgstr ""
+
+#: src/Inpaint.tsx:411
+msgid "Adjust prompt and GO"
+msgstr ""
+
+#: pages/admin.tsx:227
+#: src/MyAppBar.tsx:266
+msgid "Admin"
+msgstr "מנהל"
+
+#: src/OutputImage.tsx:440
+msgid "Alternatively, if this is what you really wanted, turn off the NSFW filter below (you might need to confirm your birthdate first)."
+msgstr ""
+
+#: pages/order/[_id].tsx:58
+msgid "Amount"
+msgstr "ערך"
+
+#: src/Starred.tsx:70
+msgid "An error occured:"
+msgstr ""
+
+#: src/sd/Controls.tsx:828
+#~ msgid "Anime.  Original, previous model (v1.2)"
+#~ msgstr ""
+
+#: pages/[_id].tsx:142
+#: pages/[_id].tsx:187
+#: pages/s/[_id].tsx:286
+msgid "Anonymous User"
+msgstr ""
+
+#: pages/history.tsx:279
+msgid "Are you sure?  This action cannot be undone"
+msgstr ""
+
+#: pages/history.tsx:139
+msgid "Are you sure?  This cannot be undone."
+msgstr ""
+
+#: pages/stats.tsx:107
+msgid "As a fully open source project, we're excited to have total transparancy and share this data with you. Get involved now on our <0>GitHub!</0>"
+msgstr ""
+
+#: pages/order/[_id].tsx:75
+msgid "Back to Credits"
+msgstr "חזרה לנקודות קרדיט"
+
+#: pages/start.tsx:126
+msgid "Be Responsible"
+msgstr "גילוי אחריות"
+
+#: pages/upsample.tsx:91
+msgid "Best for Anime"
+msgstr ""
+
+#: src/sd/Controls.tsx:674
+#~ msgid "Best for Anime characters"
+#~ msgstr ""
+
+#: src/sd/Controls.tsx:808
+#~ msgid "Best for Anime.  Final Release.  Oct 6"
+#~ msgstr ""
+
+#: pages/credits.tsx:199
+#~ msgid "Buy 50 credits for $1"
+#~ msgstr "רכישת 50 נקודות קרדיט ב-$1"
+
+#: pages/[_id].tsx:126
+#: src/asyncConfirm.tsx:67
+msgid "Cancel"
+msgstr ""
+
+#: pages/s/[_id].tsx:327
+msgid "CFG"
+msgstr ""
+
+#: pages/[_id].tsx:87
+msgid "Check out {username}'s page on kiri.art"
+msgstr ""
+
+#: pages/[_id].tsx:83
+#~ msgid "Check out my awesome work at {url}"
+#~ msgstr ""
+
+#: pages/[_id].tsx:88
+msgid "Check out this user page on kiri.art"
+msgstr ""
+
+#: pages/checkout.tsx:61
+#: pages/checkout.tsx:64
+#: pages/credits.tsx:275
+msgid "Checkout"
+msgstr "השלמת קנייה"
+
+#: pages/share_target.tsx:20
+msgid "Choose Share Target"
+msgstr ""
+
+#: src/sd/Controls.tsx:305
+msgid "Classifier-Free Guidance (Scale)"
+msgstr "הנחייה ללא סיווג (סולם)"
+
+#: pages/history.tsx:296
+msgid "Clear History"
+msgstr ""
+
+#: pages/credits.tsx:64
+msgid "Code already redeeemed maximum number of times, sorry."
+msgstr "מצטערים, הקוד כבר מומש מספר מרבי של פעמים."
+
+#: src/Inpaint.tsx:418
+msgid "Coming Soon"
+msgstr ""
+
+#: pages/index.tsx:281
+msgid "Community"
+msgstr ""
+
+#: src/sd/Controls.tsx:795
+msgid "Confirm Date of Birth"
+msgstr ""
+
+#: pages/login.tsx:93
+msgid "Connect with {0}"
+msgstr "להתחבר אל {0}"
+
+#: pages/[_id].tsx:104
+msgid "Copied to clipboard"
+msgstr ""
+
+#: src/sd/Addons/common.tsx:373
+msgid "Created images may not be sold."
+msgstr ""
+
+#: pages/order/[_id].tsx:64
+msgid "Credits"
+msgstr ""
+
+#: src/MyAppBar.tsx:412
+msgid "Credits:"
+msgstr "נקודות קרדיט:"
+
+#: pages/order/[_id].tsx:61
+msgid "Currency"
+msgstr "מטבע"
+
+#: pages/order/[_id].tsx:55
+msgid "Date"
+msgstr "תאריך"
+
+#: pages/account/data.tsx:81
+msgid "Delete My Account"
+msgstr ""
+
+#: src/Starred.tsx:25
+msgid "Delete this star?"
+msgstr ""
+
+#: src/sd/Controls.tsx:115
+msgid "Description / caption of your desired image. May include art styles like 'impressionist', 'digital art', photographic styles and lenses, and other hints."
+msgstr "תיאור / כתובית לתמונה הרצויה. יכולים לכלול סגנונות אמנות כמו \"אימפרסיוניזם\", \"אמנות דיגיטלית\", סגנונות ועדשות צילום ורמזים נוספים."
+
+#: src/sd/Controls.tsx:214
+msgid "Description of all the things you <0>don't want</0> in the output image, e.g. prompt: \"bouquet of roses\", negative prompt: \"red roses\". You can also ask to exclude common diffusion artifacts like \"deformed hands\". Click the \"reset\" icon for some common defaults."
+msgstr ""
+
+#: pages/account/data.tsx:132
+msgid "Destroy my Data"
+msgstr ""
+
+#: pages/account/data.tsx:134
+msgid "Destroying..."
+msgstr ""
+
+#: pages/start.tsx:130
+msgid "Do not create any harmful content (racist, inciteful, etc)."
+msgstr "אין לייצר תוכן פוגעני (גזעני, מסית וכד')."
+
+#: pages/account/data.tsx:136
+msgid "Done!"
+msgstr ""
+
+#: pages/credits.tsx:198
+msgid "Earn free credits by contributing to the project on GitHub!"
+msgstr "צבור נקודות קרדיט בחינם על-ידי תרומה לפרויקט ב-GitHub!"
+
+#: pages/logs.tsx:508
+msgid "Event Log"
+msgstr ""
+
+#: pages/index.tsx:320
+msgid "Explicit"
+msgstr ""
+
+#: pages/upsample.tsx:141
+msgid "Face Enhance"
+msgstr ""
+
+#: pages/upsample.tsx:149
+msgid "Face Restoration. Good for photorealistic images, bad for anime."
+msgstr ""
+
+#: pages/s/[_id].tsx:233
+#: src/sd/Addons/common.tsx:421
+msgid "Failed to copy to clipboard"
+msgstr ""
+
+#: src/MyAppBar.tsx:209
+msgid "FAQ"
+msgstr ""
+
+#: pages/upsample.tsx:261
+msgid "File is not a valid image."
+msgstr ""
+
+#: pages/upsample.tsx:267
+msgid "File is too large; {maxSizeText} max."
+msgstr ""
+
+#: pages/index.tsx:70
+msgid "Filter"
+msgstr ""
+
+#: src/sd/Controls.tsx:773
+msgid "Filter out images that may be NSFW (\"Not Safe for Work\") and inappropriate for under 18s."
+msgstr ""
+
+#: src/sd/Controls.tsx:798
+#~ msgid "Fine-tuned SD; Best for Inpainting"
+#~ msgstr ""
+
+#: src/MyAppBar.tsx:222
+msgid "Forums"
+msgstr ""
+
+#: pages/credits.tsx:178
+msgid "Free Credits"
+msgstr "נקודות קרדיט בחינם"
+
+#: pages/faq.tsx:81
+msgid "Frequently Asked Questions (FAQ)"
+msgstr ""
+
+#: src/sd/Controls.tsx:798
+#~ msgid "Full precision, slower, sometimes better."
+#~ msgstr ""
+
+#: pages/upsample.tsx:101
+msgid "General - v3"
+msgstr ""
+
+#: src/GoButton.tsx:71
+msgid "Get More Credits"
+msgstr "קבל עוד נקודות קרדיט"
+
+#: pages/login.tsx:56
+#: src/MyAppBar.tsx:245
+msgid "GitHub"
+msgstr "GitHub"
+
+#: src/GoButton.tsx:69
+msgid "Go"
+msgstr "קדימה"
+
+#: pages/login.tsx:40
+msgid "Google"
+msgstr "Google"
+
+#: pages/s/[_id].tsx:343
+#: src/sd/Controls.tsx:483
+msgid "Height"
+msgstr "גובה"
+
+#: pages/history.tsx:287
+#: src/MyAppBar.tsx:409
+msgid "History"
+msgstr ""
+
+#: pages/history.tsx:151
+#~ msgid "History is kept on your <0>local device only</0>. It is not backed up to the cloud nor visible to others (in contrast to \"starred\" images). Only the last {MAX_HISTORY} items are kept."
+#~ msgstr ""
+
+#: pages/history.tsx:240
+#~ msgid "History is kept on your <0>local device only</0>. It is not backed up to the cloud nor visible to others (in contrast to <1>starred</1> images). Only the last {MAX_HISTORY} items are kept."
+#~ msgstr ""
+
+#: pages/history.tsx:289
+msgid "History is kept on your <0>local device only</0>. It is not backed up to the cloud nor visible to others (in contrast to your <1>starred</1> images). Only the last {MAX_HISTORY} items are kept."
+msgstr ""
+
+#: pages/index.tsx:271
+#: pages/start.tsx:108
+#: src/MyAppBar.tsx:122
+msgid "Home"
+msgstr "דף הבית"
+
+#: src/sd/Controls.tsx:311
+msgid "How closely to follow the prompt. Lower values = more creative, more variety. Higher values = more exact, may cause artifacts. Values of 5 - 15 tend to work best."
+msgstr "עד כמה יש להיצמד להנחיה. ערכים נמוכים יותר = יותר יצירתיות וגיוון. ערכים גבוהים יותר = יותר דיוק, ייתכנו ארטיפקטים. בדרך כלל הערכים הטובים ביותר הם 5 - 15."
+
+#: src/sd/Controls.tsx:351
+msgid "Image Guidance Scale"
+msgstr ""
+
+#: pages/upsample.tsx:211
+#: src/InputImage.tsx:28
+msgid "Image Loaded"
+msgstr ""
+
+#: pages/img2img.tsx:17
+#: pages/start.tsx:27
+#: src/MyAppBar.tsx:152
+msgid "Image to Image"
+msgstr "תמונה לתמונה"
+
+#: src/Inpaint.tsx:423
+msgid "Image will be down scaled to max 1024x1024."
+msgstr ""
+
+#: src/Inpaint.tsx:528
+#~ msgid "Image will be scaled to max 512x512 (for now)"
+#~ msgstr ""
+
+#: pages/upsample.tsx:378
+msgid "Images should be max {maxSizeText}."
+msgstr ""
+
+#: src/IPix2Pix.tsx:49
+msgid "Important Tips"
+msgstr ""
+
+#: src/OutputImage.tsx:384
+msgid "Inpaint"
+msgstr ""
+
+#: pages/inpaint.tsx:17
+#: pages/start.tsx:33
+#: src/MyAppBar.tsx:167
+#: src/OutputImage.tsx:462
+msgid "Inpainting"
+msgstr "תיקון תמונה"
+
+#: pages/ipix2pix.tsx:17
+#: src/MyAppBar.tsx:197
+#: src/OutputImage.tsx:377
+msgid "Instruct Pix2Pix"
+msgstr ""
+
+#: src/IPix2Pix.tsx:51
+msgid "Instruct-Pix2Pix is a Stable Diffusion model fine-tuned for editing images from human instructions. Given an input image and a written instruction that tells the model what to do, the model follows these instructions to edit the image."
+msgstr ""
+
+#: pages/about.tsx:52
+msgid "It can be used here instantly with free & paid credits, run for free on your own computer (if you have a suitable GPU) or very cheaply via <0>banana.dev</0>'s serverless GPU cloud (see the <1>README</1> for details). Get involved in our <2>GitHub project page</2> and let's build something awesome together."
+msgstr ""
+
+#: pages/about.tsx:45
+msgid "It is Free and Open Source Software (\"FOSS\") developed by the community."
+msgstr ""
+
+#: pages/about.tsx:40
+msgid "It's focus is a simple, <0>zero-setup</0>, <1>mobile-first</1> interface that's <2>easy-to-share</2> with friends."
+msgstr ""
+
+#: src/Starred.tsx:74
+msgid "Item was reported {0} times has been removed.  Thank you!"
+msgstr ""
+
+#: src/Starred.tsx:78
+msgid "Item was reported {0} times.  Thanks for reporting!"
+msgstr ""
+
+#: src/Starred.tsx:37
+msgid "Items reported by {NUM_REPORTS_UNTIL_REMOVAL} users will be automatically removed."
+msgstr ""
+
+#: src/sd/Controls.tsx:850
+#~ msgid "Japanese / Japanglish prompt input, style"
+#~ msgstr ""
+
+#: pages/stats.tsx:262
+#: pages/stats.tsx:386
+#: pages/stats.tsx:527
+msgid "Last 2 weeks"
+msgstr ""
+
+#: pages/stats.tsx:123
+msgid "Last 24 hours"
+msgstr ""
+
+#: pages/stats.tsx:78
+#~ msgid "Last 30 days"
+#~ msgstr ""
+
+#: src/sd/Controls.tsx:768
+#~ msgid "Latest Stable Diffusion, Nov 24th! (512x512)"
+#~ msgstr ""
+
+#: src/sd/Controls.tsx:778
+#~ msgid "Latest Stable Diffusion, Nov 24th! (768x768)"
+#~ msgstr ""
+
+#: src/sd/Controls.tsx:768
+#~ msgid "Latest Stable Diffusion, Oct 20th!"
+#~ msgstr ""
+
+#: pages/[_id].tsx:199
+#: pages/credits.tsx:109
+msgid "Loading..."
+msgstr "טוען..."
+
+#: src/GoButton.tsx:70
+#: src/MyAppBar.tsx:438
+msgid "Login"
+msgstr "התחברות"
+
+#: src/MyAppBar.tsx:426
+msgid "Logout"
+msgstr "ציאה"
+
+#: src/sd/Controls.tsx:494
+#~ msgid "Maximum size is 1024x768 or 768x1024 because of memory limits."
+#~ msgstr "עקב הגבלות הזיכרון הגודל המקסימלי הוא 1024x768 או 768x1024."
+
+#: src/sd/Addons/common.tsx:363
+msgid "May only be used with free credits."
+msgstr ""
+
+#: pages/s/[_id].tsx:293
+#: pages/upsample.tsx:63
+#: pages/upsample.tsx:67
+#: src/sd/ModelSelect.tsx:427
+#: src/sd/ModelSelect.tsx:440
+msgid "Model"
+msgstr ""
+
+#: src/sd/Addons/common.tsx:264
+msgid "Model is already added."
+msgstr ""
+
+#: src/sd/Addons/common.tsx:240
+msgid "Model must be a \"{0}\", not a \"{type}\"."
+msgstr ""
+
+#: src/sd/Addons/common.tsx:207
+#~ msgid "Model must be a \"{requiredType}\", not a \"{type}\"."
+#~ msgstr ""
+
+#: src/sd/Addons.tsx:145
+#~ msgid "Model must be a \"Textual Inversion\", not a \"{type}\"."
+#~ msgstr ""
+
+#: pages/index.tsx:342
+msgid "Most Popular"
+msgstr ""
+
+#: pages/index.tsx:339
+msgid "Most Recent"
+msgstr ""
+
+#: src/sd/Controls.tsx:456
+#~ msgid "Must be a multiple of 64. Maximum image size is 1024x768 or 768x1024 because of memory limits."
+#~ msgstr "חייב להיות כפולה של 64. עקב הגבלות הזיכרון גודל התמונה המקסימלי הוא 1024x768 או 768x1024."
+
+#: src/sd/Controls.tsx:456
+#: src/sd/Controls.tsx:495
+msgid "Must be a multiple of 64. Maximum size is 1024x1024 because of memory limits (but you can upsample to 4x resolution afterwards)."
+msgstr ""
+
+#: src/sd/Addons/common.tsx:355
+msgid "Must credit the model creator."
+msgstr ""
+
+#: pages/credits.tsx:166
+msgid "My Credits"
+msgstr "הקרדיט שלי"
+
+#: pages/account/data.tsx:26
+#: src/MyAppBar.tsx:415
+msgid "My Data"
+msgstr ""
+
+#: pages/s/[_id].tsx:324
+#: src/sd/Controls.tsx:191
+msgid "Negative Prompt"
+msgstr ""
+
+#: pages/stats.tsx:134
+#~ msgid "New Requests"
+#~ msgstr ""
+
+#: pages/stats.tsx:596
+msgid "New Users"
+msgstr ""
+
+#: pages/news.tsx:12
+msgid "News"
+msgstr ""
+
+#: pages/credits.tsx:192
+msgid "Next credits on:"
+msgstr "נקודות הקרדיט הבאות ב-:"
+
+#: pages/start.tsx:135
+msgid "No deepfakes aside for fair use (e.g. humour, education, nothing misleading or political)."
+msgstr "דיפ-פייק אסור, פרט למה שעומד בכללי שימוש הוגן (למשל הומור, חינוך, ללא תכנים מטעים או פוליטיים)."
+
+#: pages/credits.tsx:61
+msgid "No such code exists."
+msgstr "אין קוד כזה"
+
+#: src/sd/Addons/common.tsx:203
+msgid "No valid model ID, URL, or hash found."
+msgstr ""
+
+#: pages/account/data.tsx:143
+msgid "Note: this only deletes your data from our servers and <0>this device</0>. If you have used our app on other devices, you should uninstall it there too (or clear the browser's local storage)."
+msgstr ""
+
+#: src/Inpaint.tsx:417
+msgid "Notes"
+msgstr ""
+
+#: pages/index.tsx:306
+#: src/sd/Controls.tsx:765
+msgid "NSFW Filter"
+msgstr ""
+
+#: src/sd/Controls.tsx:400
+msgid "Number of denoising steps (how many times to iterate over and improve the image). Larger numbers take longer to render but may produce higher quality results."
+msgstr "מספר השלבים בהפחתת רעש (כמה פעמים לחזור על הפעולה ולשפר את התמונה). עבור מספרים גדולים הרנדור לוקח יותר זמן, אבל ייתכן שהתוצאות שיתקבלו יהיו איכותיות יותר."
+
+#: src/sd/Controls.tsx:391
+msgid "Number of Inference Steps"
+msgstr "מספר שלבי ההיסק"
+
+#: src/asyncConfirm.tsx:70
+msgid "OK"
+msgstr ""
+
+#: pages/index.tsx:90
+msgid "Only show stars with matching prompts. More advanced filters coming soon. Separate multiple terms with a pipe (\"|\") character."
+msgstr ""
+
+#: pages/start.tsx:166
+msgid "Open Source, developer friendly."
+msgstr ""
+
+#: pages/order/[_id].tsx:52
+msgid "Order {_id}"
+msgstr "הזמנה {_id}"
+
+#: pages/credits.tsx:293
+#: pages/order/[_id].tsx:78
+msgid "Order History"
+msgstr "היסטוריית הזמנות"
+
+#: pages/order/[_id].tsx:49
+#: pages/orders.tsx:46
+msgid "Order Status"
+msgstr "סטטוס הזמהנ"
+
+#: pages/orders.tsx:49
+msgid "Orders"
+msgstr "הזמנות"
+
+#: pages/upsample.tsx:81
+msgid "Original model, best for most cases."
+msgstr ""
+
+#: pages/stats.tsx:616
+msgid "Our <0>event logs</0> are also available."
+msgstr ""
+
+#: pages/credits.tsx:210
+msgid "Paid credits help you jump the queue!"
+msgstr ""
+
+#: src/CheckoutForm.tsx:82
+msgid "Pay"
+msgstr "תשלום"
+
+#: src/sd/Controls.tsx:536
+msgid "Please enter a valid seed or turn \"Randomize\" back on."
+msgstr ""
+
+#: pages/credits.tsx:273
+#: src/CheckoutForm.tsx:82
+msgid "Please wait..."
+msgstr "נא להמתין..."
+
+#: src/OutputImage.tsx:438
+msgid "Potential NSFW content detected. A black image was returned instead. Try again with a different prompt and/or seed."
+msgstr ""
+
+#: pages/account/data.tsx:29
+msgid "Privacy"
+msgstr ""
+
+#: pages/privacy.tsx:14
+#: src/Copyright.tsx:28
+msgid "Privacy Policy"
+msgstr ""
+
+#: src/MyAppBar.tsx:406
+msgid "Profile"
+msgstr ""
+
+#: pages/start.tsx:150
+msgid "Project Goals"
+msgstr ""
+
+#: pages/s/[_id].tsx:320
+#: src/sd/Controls.tsx:93
+msgid "Prompt"
+msgstr ""
+
+#: src/sd/Controls.tsx:981
+msgid "Provider 1 is our original, historic provider. Provider 2 is a new, additional provider - with generations costing 0.25 credits each - temporarily - while we're still working on this."
+msgstr ""
+
+#: pages/credits.tsx:170
+msgid "Purchase Successful!"
+msgstr "הרכישה בוצעה בהצלחה!"
+
+#: pages/credits.tsx:203
+msgid "Purchased Credits"
+msgstr "נקודות קרדיט שנרכשו"
+
+#: pages/credits.tsx:206
+msgid "Purchased credits are used after you run out of free credits that month, and don't expire."
+msgstr "נקודות קרדיט שנרכשו מנוצלות אחרי שנגמרו נקודות הקרדיט הניתנות בחינם באותו החודש, ואין להן תוקף."
+
+#: src/sd/Controls.tsx:357
+msgid "Push the generated image towards the inital image. Higher image guidance scale encourages generated images that are closely linked to the source image, usually at the expense of lower image quality."
+msgstr ""
+
+#: src/Inpaint.tsx:398
+msgid "Quick Start"
+msgstr ""
+
+#: src/sd/Controls.tsx:609
+msgid "Randomize"
+msgstr ""
+
+#: src/sd/Controls.tsx:617
+msgid "Randomize Seed on every request. This means each new image will be completely different. If you want to, instead, \"tweak\" your last creation, turn this off."
+msgstr ""
+
+#: pages/start.tsx:212
+msgid "Read the full Terms of Service below."
+msgstr ""
+
+#: pages/order/[_id].tsx:71
+msgid "Reason"
+msgstr "סיבה"
+
+#: pages/credits.tsx:109
+msgid "Redeem"
+msgstr "מימוש"
+
+#: pages/credits.tsx:100
+msgid "Redeem Credit Code"
+msgstr "מימוש קוד קרדיט"
+
+#: pages/credits.tsx:296
+msgid "Reminder: this is Free and Open Source Software. You can run your own copy for free on your own PC, with either a suitable graphics card or a cheap Banana.Dev acccount. More info on the <0>About Page</0>."
+msgstr "תזכורת: זוהי תוכנה חינמית עם קוד פתוח. ניתן להפעיל בחינם עותק משלך במחשב האישי שלך, עם כרטיס גרפי מתאים או חשבון Banana.Dev זול.  מידע נוסף ניתן למצוא <0>בדף \"אודות\"</0>."
+
+#: pages/about.tsx:57
+#~ msgid "Rendering can be performed either 1) locally with a Banana.Dev docker image (recommended), 2) locally with an existing Stable Diffusion installation, or 3) remotely via a Banana.Dev account. Details in the <0>project README</0>."
+#~ msgstr "ניתן לבצע רינדור או 1) באופן מקומי עם תמונת docker של Banana.Dev (מומלץ), 2) באופן מקומי עם התקנה קיימת של Stable Diffusion, או 3) מרחוק, דרך חשבון Banana.Dev. פרטים <0>בקובץ ה-README של הפרויקט</0>."
+
+#: src/Starred.tsx:36
+msgid "Report this star?"
+msgstr ""
+
+#: pages/stats.tsx:123
+#: pages/stats.tsx:262
+#: pages/stats.tsx:386
+msgid "Requests"
+msgstr ""
+
+#: pages/resources.tsx:11
+msgid "Resources"
+msgstr ""
+
+#: src/Inpaint.tsx:417
+msgid "Roadmap"
+msgstr ""
+
+#: src/sd/Controls.tsx:875
+#: src/sd/Controls.tsx:879
+msgid "Sampler"
+msgstr ""
+
+#: pages/[_id].tsx:131
+msgid "Save"
+msgstr ""
+
+#: src/sd/Addons/common.tsx:100
+msgid "Scale"
+msgstr ""
+
+#: pages/about.tsx:32
+#~ msgid "SD-MUI is a WEB UI frontend for <0>Stability.AI</0>'s <1>Stable Diffusion</1>. It is FOSS (Free and Open Source Software Frontend) and developed by the community."
+#~ msgstr "SD-MUI הוא קצה קדמי של ממשק משתמש רשת (WEB UI) עבור <1>Stable Diffusion</1> של <0>Stability.AI</0>. מדובר ב-FOSS (ראשי תיבות באנגלית של \"קצה קדמי של תוכנה חינמית עם קוד פתוח), התוכנה מפותחת על-ידי הקהילה."
+
+#: pages/checkout.tsx:80
+msgid "Secure Payment via Stripe.com and partners."
+msgstr ""
+
+#: pages/s/[_id].tsx:146
+msgid "See all inputs and remix at {url}"
+msgstr ""
+
+#: pages/account/data.tsx:60
+msgid "See also our <0>Terms of Service</0> and <1>Privacy Policy</1>"
+msgstr ""
+
+#: pages/s/[_id].tsx:149
+#: src/OutputImage.tsx:167
+msgid "See my Kiri.Art creation!"
+msgstr ""
+
+#: pages/s/[_id].tsx:347
+#: src/sd/Controls.tsx:526
+msgid "Seed"
+msgstr ""
+
+#: src/OutputImage.tsx:455
+msgid "SEND IMAGE TO"
+msgstr ""
+
+#: src/sd/Controls.tsx:670
+msgid "Share Inputs"
+msgstr ""
+
+#: pages/starred.tsx:28
+#~ msgid "Share your Stars with the World"
+#~ msgstr ""
+
+#: pages/s/[_id].tsx:331
+msgid "Sheduler"
+msgstr ""
+
+#: pages/credits.tsx:235
+msgid "So, just owning {MIN_PAID_CREDITS} paid credits"
+msgstr ""
+
+#: src/sd/Controls.tsx:977
+msgid "Speed, stability, cost"
+msgstr ""
+
+#: src/sd/Controls.tsx:788
+#~ msgid "Stable Diffusion from Oct 20th"
+#~ msgstr ""
+
+#: pages/starred.tsx:24
+#: src/MyAppBar.tsx:389
+#~ msgid "Starred"
+#~ msgstr ""
+
+#: pages/index.tsx:275
+msgid "Start Creating"
+msgstr ""
+
+#: pages/stats.tsx:104
+#: src/MyAppBar.tsx:232
+msgid "Stats"
+msgstr ""
+
+#: pages/order/[_id].tsx:67
+msgid "Status"
+msgstr "סטטוס"
+
+#: src/Inpaint.tsx:439
+#~ msgid "Status: In Active Development"
+#~ msgstr "סטטוס: בפיתוח פעיל"
+
+#: pages/s/[_id].tsx:335
+msgid "Steps"
+msgstr ""
+
+#: pages/credits.tsx:91
+msgid "Successfully redeemed {0} credits."
+msgstr "{0} נקודות קרדיט מומשו בהצלחה."
+
+#: pages/start.tsx:155
+msgid "Super simple, easy to share."
+msgstr ""
+
+#: pages/credits.tsx:214
+msgid "Tell me more?"
+msgstr ""
+
+#: pages/start.tsx:194
+#: src/Copyright.tsx:24
+msgid "Terms of Service"
+msgstr "תנאי השירות"
+
+#: pages/start.tsx:21
+#: pages/txt2img.tsx:126
+#: src/MyAppBar.tsx:137
+msgid "Text to Image"
+msgstr "טקסט לתמונה"
+
+#: pages/credits.tsx:281
+#: src/CheckoutForm.tsx:86
+msgid "The charge will appear from \"Wastelands Networking\" or \"KIRI.ART\"."
+msgstr ""
+
+#: pages/credits.tsx:192
+#: src/CheckoutForm.tsx:62
+#~ msgid "The charge will appear from \"Wastelands Networking\" or \"Wastelands* SD-MUI\"."
+#~ msgstr "החיוב יופיע תחת \"Wastelands Networking\" או \"Wastelands* SD-MUI\"."
+
+#: pages/credits.tsx:216
+msgid "There are 3 queue priorites, served in this order:"
+msgstr ""
+
+#: src/Starred.tsx:26
+msgid "This cannot be undone.  All likes will be lost."
+msgstr ""
+
+#: pages/start.tsx:185
+msgid "This project is based on Free and Open Source Software. You can run it on your own computer for free (if you have a suitable GPU, or with your own Banana serverless GPU account). Want to get involved? See the <0>about</0> page."
+msgstr "פרויקט זה מבוסס על תוכנה חינמית עם קוד פתוח. ניתן להפעיל אותה במחשב האישי שלך בחינם (אם יש לך מעבד גרפי מתאים, או עם חשבון עיבוד גרפי Banana משלך ללא שרת). רוצה להשתתף? ראה את הדף <0>אודות</0>."
+
+#: pages/credits.tsx:287
+msgid "This project is community run by volunteers in our spare time. We make no guarantees, and refunds are not possible at this time."
+msgstr ""
+
+#: pages/credits.tsx:210
+#~ msgid "This project is community run by volunteers in our spare time. We make no guarantees. It could stop working at any time, and no refunds will be provided. To that end, it is only possible to buy $1 worth of credits at a time."
+#~ msgstr "זהו פרויקט קהילתי המיושם על-ידי מתנדבים בזמן החופשי שלנו. איננו נותנים שום אחריות. הוא עלול להפסיק לעבוד בכל עת, ולא יינתן החזר כספי. בהתאם לזאת, ניתן לרכוש נקודות קרדיט בשווי דולר אחד בלבד בכל פעם."
+
+#: pages/credits.tsx:229
+msgid "those using free credits, and have {MIN_PAID_CREDITS} or less paid credits."
+msgstr ""
+
+#: pages/credits.tsx:219
+msgid "those using paid credits."
+msgstr ""
+
+#: pages/checkout.tsx:73
+msgid "TOTAL"
+msgstr ""
+
+#: pages/credits.tsx:174
+msgid "Total Credits"
+msgstr "סה\"כ נקודות קרדיט"
+
+#: pages/credits.tsx:176
+msgid "Total credits available for immediate use."
+msgstr "סה\"כ נקודות קרדיט זמינות לניצול מיידי."
+
+#: pages/stats.tsx:370
+#: pages/stats.tsx:512
+msgid "Total Requests"
+msgstr ""
+
+#: pages/stats.tsx:602
+msgid "Total Users"
+msgstr ""
+
+#: pages/start.tsx:168
+msgid "Transparent development and easy for developers to get involved. Especially web devs without any prior background in Machine Learning."
+msgstr ""
+
+#: pages/login.tsx:48
+msgid "Twitter"
+msgstr ""
+
+#: pages/account/data.tsx:94
+msgid "Type the text in the box below to enable this service."
+msgstr ""
+
+#: src/Inpaint.tsx:403
+msgid "Upload an image with button below"
+msgstr ""
+
+#: src/OutputImage.tsx:387
+#: src/OutputImage.tsx:459
+msgid "Upsample"
+msgstr ""
+
+#: pages/start.tsx:39
+#: pages/upsample.tsx:340
+#: src/MyAppBar.tsx:182
+msgid "Upsampling"
+msgstr ""
+
+#: pages/checkout.tsx:73
+msgid "USD"
+msgstr ""
+
+#: src/Inpaint.tsx:408
+msgid "Use mouse / finger to draw mask over it"
+msgstr ""
+
+#: pages/account/data.tsx:90
+msgid "Use the button below to <0>irreversably</0> delete your account and all associated data."
+msgstr ""
+
+#: pages/[_id].tsx:188
+#: pages/[_id].tsx:200
+msgid "User not found"
+msgstr ""
+
+#: pages/[_id].tsx:136
+msgid "Username not available."
+msgstr ""
+
+#: pages/stats.tsx:527
+msgid "Users"
+msgstr ""
+
+#: src/sd/Controls.tsx:547
+msgid "Using an identical seed with identical options (prompt, guidance scale, etc) will always produce the same image. This can be useful to tweak prior creations, to understand how the other options affect the process (by removing the \"random\" element), or when sharing your work. A number between {0} and {MAX_SEED_VALUE}."
+msgstr ""
+
+#: pages/about.tsx:104
+msgid "We cannot overstate our thanks, appreciation and gratitude towards the following researchers, organizations and companies for their role in helping to <0>democratize AI</0>."
+msgstr ""
+
+#: pages/account/data.tsx:47
+msgid "We keep a log of <0>user requests</0> that <1>do not include prompts</1> nor input images or result images (except for images you've starred)."
+msgstr ""
+
+#: src/IPix2Pix.tsx:49
+msgid "What is this?"
+msgstr ""
+
+#: pages/s/[_id].tsx:339
+#: src/sd/Controls.tsx:444
+msgid "Width"
+msgstr "רוחב"
+
+#: src/sd/Controls.tsx:455
+#: src/sd/Controls.tsx:494
+msgid "Width of output image."
+msgstr "רוחב תמונת הפלט"
+
+#: pages/account/data.tsx:67
+msgid "You can download your data at anytime, in a ZIP file (of JSON collections). This includes <0>all data</0> in our database associated with your account."
+msgstr ""
+
+#: pages/about.tsx:44
+#~ msgid "You can run it for free on your own computer (if you have a suitable GPU) or very cheaply via <0>Banana.Dev</0>'s serverless GPU cloud. Get involved in our <1>GitHub project</1> and let's build something awesome together."
+#~ msgstr "ניתן להפעיל אותה במחשב האישי שלך בחינם (אם יש לך מעבד גרפי מתאים), או עם חשבון עיבוד גרפי ללא שרת {LRM}<0>Banana.Dev</0> בעלות נמוכה מאוד. השתתף <1>בפרויקט GitHub שלנו</1>, הבה נבנה משהו אדיר ביחד."
+
+#: pages/credits.tsx:67
+msgid "You have already redeemed this code before."
+msgstr "כבר מימשת קוד זה בעבר."
+
+#: pages/start.tsx:141
+msgid "You must make clear on any content you share elsewhere that the image is computer generated."
+msgstr "חובה להבהיר בכל תוכן אותו משתפים בכל מקום אחר כי התמונה הזו נוצרה באמצעות מחשב."
+
+#: pages/credits.tsx:181
+#~ msgid "Your <0>{0}</0><1>*</1> free credits are topped up every <2>day</2><3>*</3>. They are used before your paid credits. Unused credits don't carry over."
+#~ msgstr ""
+
+#: pages/credits.tsx:180
+msgid "Your <0>{DAILY_FREE_CREDITS}</0><1>*</1> free credits are topped up every <2>day</2><3>*</3>. They are used before your paid credits. Unused credits don't carry over."
+msgstr ""
+
+#: pages/account/data.tsx:43
+msgid "Your <0>history</0> is stored on your local device only, and is not backed up to our servers."
+msgstr ""
+
+#: pages/account/data.tsx:54
+msgid "Your <0>IP address</0> and user agent is recorded on each successful log in."
+msgstr ""
+
+#: pages/starred.tsx:32
+#~ msgid "Your <0>starred</0> items are public and appear on your profile."
+#~ msgstr ""
+
+#: pages/account/data.tsx:38
+msgid "Your data is stored in our database in <0>Paris, France</0>."
+msgstr ""
+
+#: pages/credits.tsx:147
+#~ msgid "Your free credits are topped up every month. They are used before your paid credits. Unused credits don't carry over."
+#~ msgstr "נקודות הקרדיט הניתנות בחינם מתווספות בכל חודש. הן מנוצלות לפני ניצול הנקודות בתשלום. נקודות קרדיט שלא נוצלו אינן מועברות."
+
+#: pages/start.tsx:157
+msgid "Zero setup, mobile-first. Easy for anyone - no matter their tech experience - to have access to this technology, and be able to play around and get excited about it."
+msgstr ""
